@@ -1,0 +1,5 @@
+# robots.txt – Vocht & Fundering Uitgelegd
+User-agent: *
+Allow: /
+
+Sitemap: https://vochtuitgelegd.nl/sitemap.xml
